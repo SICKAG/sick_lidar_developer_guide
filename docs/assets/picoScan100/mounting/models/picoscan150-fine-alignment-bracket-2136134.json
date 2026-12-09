@@ -1,0 +1,87 @@
+{
+ "camera": {
+  "az": 38.0,
+  "el": 22.0,
+  "dist": 460.0,
+  "focus": [
+   0.0,
+   50.0,
+   0.0
+  ],
+  "fov": 28.0
+ },
+ "mountingMarks": {
+  "size": [
+   640,
+   640
+  ],
+  "pixels": [
+   [
+    406.4,
+    461.4
+   ]
+  ]
+ },
+ "background": "#f6f7f9",
+ "explode": {
+  "sensor": [
+   0.0,
+   75.0,
+   0.0
+  ],
+  "screws": [
+   0.0,
+   -32.0,
+   0.0
+  ]
+ },
+ "beam": {
+  "centre": [
+   -8.952260894296358e-18,
+   81.8,
+   1.6031007577085024
+  ],
+  "forward": [
+   1.2246467991473532e-16,
+   0.0,
+   -1.0
+  ],
+  "side": [
+   -1.0,
+   0.0,
+   -1.2246467991473532e-16
+  ],
+  "normal": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "radius": 95.0,
+  "fov": 276.0,
+  "period_s": 4.0,
+  "send": {
+   "start": 24.235523104698785,
+   "height": 8.0,
+   "offset": 0,
+   "slope": 0.0048
+  },
+  "receive": {
+   "start": 24.289575787974094,
+   "height": 19.0,
+   "offset": -3.0
+  },
+  "colours": {
+   "send": "#1f5fe0",
+   "edge": "#0b3fa8",
+   "receive": "#18a59a"
+  },
+  "opacity": {
+   "send": 0.55,
+   "receive": 0.28
+  },
+  "paths": true,
+  "fans": []
+ },
+ "model": "picoscan150-fine-alignment-bracket-2136134.glb",
+ "source": "Viewer settings from the reviewed cad_to_gif review page (handover/reference/review_page.html)."
+}
