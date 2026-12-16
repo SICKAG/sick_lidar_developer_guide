@@ -1,0 +1,92 @@
+{
+ "camera": {
+  "az": -50.0,
+  "el": 22.0,
+  "dist": 860.0,
+  "focus": [
+   0.0,
+   10.0,
+   0.0
+  ],
+  "fov": 28.0
+ },
+ "mountingMarks": {
+  "size": [
+   640,
+   640
+  ],
+  "pixels": [
+   [
+    483.5,
+    363.2
+   ]
+  ]
+ },
+ "background": "#f6f7f9",
+ "explode": {
+  "sensor": [
+   -170.0,
+   0.0,
+   0.0
+  ],
+  "screws_left": [
+   0.0,
+   0.0,
+   -40.0
+  ],
+  "screws_right": [
+   0.0,
+   0.0,
+   40.0
+  ]
+ },
+ "beam": {
+  "centre": [
+   0.0,
+   31.9,
+   1.9533116446400285e-15
+  ],
+  "forward": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "side": [
+   0.0,
+   -6.123233995736766e-17,
+   1.0
+  ],
+  "normal": [
+   0.0,
+   1.0,
+   6.123233995736766e-17
+  ],
+  "radius": 170.0,
+  "fov": 360.0,
+  "period_s": 4.0,
+  "send": {
+   "start": 67.04485981380229,
+   "height": 7.0,
+   "offset": 0,
+   "slope": 0.0026
+  },
+  "receive": {
+   "start": 67.17187069698285,
+   "height": 20.0,
+   "offset": 0
+  },
+  "colours": {
+   "send": "#1f5fe0",
+   "edge": "#0b3fa8",
+   "receive": "#18a59a"
+  },
+  "opacity": {
+   "send": 0.55,
+   "receive": 0.28
+  },
+  "paths": true,
+  "fans": []
+ },
+ "model": "lrs4000-mounting-kit-1a-2093194.glb",
+ "source": "Viewer settings from the reviewed cad_to_gif review page (handover/reference/review_page.html)."
+}

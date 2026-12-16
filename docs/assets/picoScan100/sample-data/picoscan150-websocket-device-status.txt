@@ -1,0 +1,31 @@
+Connect to ws://192.168.0.1/apievents
+
+send:
+{
+	"type": "register",
+	"event": "DeviceStatus",
+	"clientId": 1
+}
+
+Response:
+{
+	"type": "register",
+	"event": "DeviceStatus",
+	"clientId": 1,
+	"status": 0,
+	"data": {
+		"DeviceStatus": 3
+	}
+}
+
+send:
+{
+	"type": "deregister",
+	"event": "DeviceStatus",
+	"clientId": 1
+}
+
+response:
+{"type":"deregister","event":"DeviceStatus","clientId":1,"status":0,"data":Event successfully deregistered.}
+
+Disconnect from ws://192.168.0.1/apievents
