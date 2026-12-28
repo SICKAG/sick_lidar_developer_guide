@@ -1,0 +1,1 @@
+three.js r160 (https://github.com/mrdoob/three.js, npm three@0.160.0), MIT License, see LICENSE.txt. Only the import paths of OrbitControls.js, GLTFLoader.js and BufferGeometryUtils.js are changed to relative paths. Loaded only when a reader opens a 3D viewer (docs/javascripts/mounting-viewer.js).
